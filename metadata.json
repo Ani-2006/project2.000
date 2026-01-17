@@ -1,0 +1,5 @@
+{
+  "name": "VoltStream - Wireless EV Dashboard",
+  "description": "A high-tech, real-time wireless EV charging dashboard for monitoring INA219 sensor data from an ESP32, featuring AI-driven power insights and futuristic visual analytics.",
+  "requestFramePermissions": []
+}
